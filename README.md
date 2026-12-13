@@ -9,9 +9,8 @@ The same link can be added on several devices. How many can stream
 at the same time depends on the provider account's connection limit,
 not on GitHub.
 
-Expiry: this link is scheduled for deletion on 13 December 2027
-(1 year from 13 December 2026). Delete this repository or the
-`indian_playlist.m3u` file at any time to stop the link earlier.
+Expiry: none. This link does not expire. Delete this repository or
+the `indian_playlist.m3u` file at any time to stop the link.
 
 Personal use only. The playlist contains account-specific stream
 URLs — do not share this repository publicly.
