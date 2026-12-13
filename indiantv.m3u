@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="India",India Playlist
+https://iptv-org.github.io/iptv/countries/in.m3u
+#EXTINF:-1 group-title="Nepal",Nepal Playlist
+https://iptv-org.github.io/iptv/countries/np.m3u
+#EXTINF:-1 group-title="UK",UK Playlist
+https://iptv-org.github.io/iptv/countries/uk.m3u
