@@ -10,6 +10,12 @@ Country playlist file: `indiantv.m3u` (India, Nepal and UK playlist entries)
 Streaming raw link:
 `https://raw.githubusercontent.com/tribhuwan7311-ship-it/indian-channel/main/indiantv.m3u`
 
+Hindi + Nepali playlist: `final_hindi_nepali/iptv.m3u`
+(Hindi and Nepali channel streams in one list)
+
+Streaming raw link:
+`https://raw.githubusercontent.com/tribhuwan7311-ship-it/indian-channel/main/final_hindi_nepali/iptv.m3u`
+
 The same link can be added on several devices. How many can stream
 at the same time depends on the provider account's connection limit,
 not on GitHub.
